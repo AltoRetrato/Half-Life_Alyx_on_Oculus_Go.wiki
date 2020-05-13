@@ -7,4 +7,5 @@ To play the game on the Oculus Go, you will need:
 * A nVIDIA GPU which supports NVENC or an AMD GPU which supports AMF VCE (see [ALVR supported GPUs](https://github.com/polygraphene/ALVR/wiki/Supported-GPU))
 * [FreePIE](https://andersmalmgren.github.io/FreePIE/) (Programmable Input Emulator)
 * The FreePIE script provided here: [Ric's_Half-Life_Alyx_FreePIE_ALVR_script.py](https://raw.githubusercontent.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/master/Ric's_Half-Life_Alyx_FreePIE_ALVR_script.py)
-* Optionally, download and edit the [ALVR_init.cmd batch file](https://raw.githubusercontent.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/master/ALVR_init.cmd) as well to make launching and closing  ALVR easier and faster
+* Optionally, download and edit the [ALVR_init.cmd batch file](https://raw.githubusercontent.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/master/ALVR_init.cmd) as well to make launching and closing ALVR easier and faster
+* Since Oculus Go doesn't have enough buttons, you will have to use the keyboard for a few functions. Optionally, you can use a Gear VR controller instead, but this requires a Bluetooth adapter that supports BLE devices.
