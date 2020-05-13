@@ -1,5 +1,3 @@
-## Why play Half-Life: Alyx on the Oculus Go?
-
 [Half-Life: Alyx](https://www.half-life.com/en/alyx) is a "killer app" for virtual reality, and a "must play" for any fan of the franchise.
 
 You can play the game with any [Steam-VR compatible VR headset](https://www.half-life.com/en/alyx/vr), including some "affordable" ones (around US$ 400) like the Oculus Rift S and Oculus Quest (not always in stock), or Windows Mixed Reality, up to one of the currently most advanced and expensive headsets: the Vive Index.
