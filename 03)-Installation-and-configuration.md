@@ -1,3 +1,5 @@
+[Screenshots and illustrations soon!]
+
 ## TL;DR
 
 * Be sure your PC can handle Half-Life: Alyx, you have an [ALVR supported GPU](https://github.com/polygraphene/ALVR/wiki/Supported-GPU) and good 5 GHz Wi-Fi
