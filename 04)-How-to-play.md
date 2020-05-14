@@ -1,4 +1,5 @@
 [Insert a hopefully good video here!]
+[Screenshots and illustrations soon!]
 
 I wrote [Ric's_Half-Life_Alyx_FreePIE_ALVR_script.py](https://raw.githubusercontent.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/master/Ric's_Half-Life_Alyx_FreePIE_ALVR_script.py) to allow you to simulate a Vive controller using the Go controller and keyboard, and to simulate 6 DoF of the controller. Here's how it works:
 * There are two modes, "0: default" and "1: fly". You can toggle between then by pressing [SPACE]
