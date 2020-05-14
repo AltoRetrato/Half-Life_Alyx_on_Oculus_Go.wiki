@@ -5,8 +5,8 @@ Please read all the wiki pages, in this order:
 * [02) Overview and requirements](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/02\)-Overview-and-requirements) [1 min. read]
 * [03) Installation and configuration](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/03\)-Installation-and-configuration)
 * [04) How to play](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/04\)-How-to-play)
-* [05) Using a Gear VR controller](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/05\)-Using-a-Gear-VR-controller)
+* [05) Using a Gear VR controller](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/05\)-Using-a-Gear-VR-controller) [1 min. read]
 * [06) Known issues](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/06\)-Known-issues) [1 min. read]
-* [07) Extra tips](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/07\)-Extra-tips)
+* [07) Extra tips](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/07\)-Extra-tips) [1 min. read]
 
 If you have questions or suggestions, feel free to [open an issue](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/issues).
