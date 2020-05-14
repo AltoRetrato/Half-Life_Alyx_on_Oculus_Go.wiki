@@ -27,7 +27,7 @@ To pair the controller with your PC (something you need to do only once):
 
 ## Turn on the controller
 
-You must click a controller button to wake up the controller before starting the FreePIE script (or before running the [ALVR_init.cmd batch file](https://raw.githubusercontent.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/master/ALVR_init.cmd)). Look in the FreePIE console to see if your Gear VR controller is connected. If it didn't connect, or if it disconnects for whatever reason, restart the script.
+You must click a controller button to wake up the controller before starting the FreePIE script (or before running the [ALVR_init.cmd batch file](https://raw.githubusercontent.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/master/ALVR_init.cmd)). Look in the FreePIE console to see if your Gear VR controller is connected. If it didn't connect, the console will show "Error: Failed to enable notify". If that happens or when it disconnects for whatever reason, restart the script.
 
 ## Using the controller
 
