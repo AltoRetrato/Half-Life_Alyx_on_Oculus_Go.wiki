@@ -1,4 +1,4 @@
-<img src="https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/raw/master/img/Fresh_from_the_oven.jpg?raw=true" align="right" width="320" height="281">
+<a href="https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/raw/master/img/Fresh_from_the_oven.jpg?raw=true"><img src="https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/raw/master/img/Fresh_from_the_oven.jpg?raw=true" align="right" width="266" height="234"></a>
 
 Here you can find all the information you need to play [Half-Life: Alyx](https://www.half-life.com/en/alyx) on the Oculus Go.
 
