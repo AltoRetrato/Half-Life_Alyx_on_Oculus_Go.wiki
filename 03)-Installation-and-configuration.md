@@ -36,4 +36,10 @@ To automate most of the above, download and edit [ALVR_init.cmd](https://raw.git
 * Start ALVR on your Oculus Go
 * When you're done, close the ALVR window on your PC to shutdown ALVR, FreePIE and SteamVR, and revert your sound device to your preferred one
 
-Start the game and, on the 1st run, select "Options > Accessibility > Single Controller: ON", then select the single controller bindings. I also recommend that you create a binding to eject your gun magazine by holding the back button on the Oculus Go controller. Go to `Current binding > Edit > Weapon > (add new binding) Use as button > Hold = Eject Magazine`. You can alternatively use [F1] to simulate the "grip" button in the Vive controller to eject the magazine. You also need to enable "Options > Accessibility > Height Adjust: Crouch".
+## Configure Half-Life: Alyx
+
+Start the game and, on the 1st run, select "Options > Accessibility > Single Controller: ON", then select the single controller bindings.
+
+Create a binding to eject your gun magazine when you hold the back button on the Oculus Go controller. Go to `Current binding > Edit > Weapon > (add new binding) Use as button > Hold = Eject Magazine`. You can alternatively use [F1] to simulate the "grip" button in the Vive controller to eject the magazine.
+
+Enable "Options > Accessibility > Height Adjust: Crouch".
