@@ -1,4 +1,4 @@
-<img src="https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/blob/master/img/Oculus_Go_with_power_bank.jpg?raw=true" alt="Oculus Go with a power bank" title="Oculus Go with a power bank" align="center" width="400" height="286"><br/>
+<a href="https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/blob/master/img/Oculus_Go_with_power_bank.jpg?raw=true"><img src="https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/blob/master/img/Oculus_Go_with_power_bank.jpg?raw=true" alt="Oculus Go with a power bank" title="Oculus Go with a power bank" align="center" width="400" height="286"></a><br/>
 
 My Oculus Go battery lasts for about 90 min. during an ALVR session, but takes about 120 min. to fully charge. For me that's respectively too short and too long, so I attached a power bank to the back of the head strap with velcro strips. This not only allows me to play for hours in a single session (ending with the Go battery fully charged), but also balances the weight, removing most of it from my nose and face, providing better comfort.
 
