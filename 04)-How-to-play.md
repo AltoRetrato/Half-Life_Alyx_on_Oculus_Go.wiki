@@ -23,4 +23,4 @@ After properly configuring the game (see instructions in previous wiki pages), h
   * If you are in "0: default" mode and HOLD [SPACE], you will enter "1: fly" mode and move not only your hand but your head position as well.
   * Hold [ALT] to fly 10 times faster.
 
-If you have one, you might prefer to [use a Gear VR controller](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/05\)-Using-a-Gear-VR-controller) instead of the keyboard.
+You can [use a Gear VR controller](https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/wiki/05\)-Using-a-Gear-VR-controller) instead of the keyboard, if you have one.
