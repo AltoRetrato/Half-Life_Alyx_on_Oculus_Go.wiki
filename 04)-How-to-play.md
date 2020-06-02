@@ -1,5 +1,3 @@
-[Video of gameplay soon!]
-
 With [Ric's_Half-Life_Alyx_FreePIE_ALVR_script.py](https://raw.githubusercontent.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/master/Ric's_Half-Life_Alyx_FreePIE_ALVR_script.py) you can use the Oculus Go controller to simulate a Vive controller.
 
 <img src="https://github.com/AltoRetrato/Half-Life_Alyx_on_Oculus_Go/blob/master/img/Oculus_Go_and_HTC_Vive_controllers2.png?raw=true" align="center"><br/><br/>
